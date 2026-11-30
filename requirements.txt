@@ -1,0 +1,8 @@
+# Environnement du projet CI03 (Python 3.12)
+# Versions utilisées pour l'exécution enregistrée dans notebooks/projet_CI03.ipynb :
+#   Python 3.12.3, numpy 2.5.4, pandas 3.0.6, matplotlib 3.11.2, scikit-learn 1.9.1
+# Résultats identiques vérifiés avec numpy 2.0.2, pandas 2.2.2, matplotlib 3.10.0, scikit-learn 1.6.1
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.10
+scikit-learn>=1.6
